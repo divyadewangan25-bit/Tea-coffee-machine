@@ -1,0 +1,15 @@
+{
+    "money": 540,
+    "total_drinks": 18,
+    "ingredients": {
+        "water": 660,
+        "milk": 100,
+        "sugar": 180,
+        "tea_powder": 30,
+        "coffee_powder": 100,
+        "ginger": 100,
+        "masala": 95,
+        "ice": 200,
+        "milk_foam": 100
+    }
+}
